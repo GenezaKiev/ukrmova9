@@ -1,0 +1,65 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Українська мова. 9 клас</title>
+<meta name="generator" content="WYSIWYG Web Builder 20 - https://www.wysiwygwebbuilder.com">
+<link href="bootstrap/jquery-ui.min.css" rel="stylesheet">
+<link href="Probe.css" rel="stylesheet">
+<link href="index.css" rel="stylesheet">
+<script src="jquery-3.7.1.min.js"></script>
+<script src="jquery-ui.min.js"></script>
+<script src="searchindex.js"></script>
+<script src="wb.sitesearch.min.js"></script>
+<script>
+var features = '';
+function searchPage(features)
+{
+   $('#SiteSearch1-dialog').dialog('open');
+   $('#SiteSearch1-dialog').empty();
+   searchResults('SiteSearch1', 'SiteSearch1-dialog', 250, 5, false, true, false, false, '_parent', 'No results', ' result(s) found for search term: ', 'seconds');
+   $('#SiteSearch1-dialog').dialog('option', 'position', 'center');
+   return false;
+}
+</script>
+<script>
+$(document).ready(function()
+{
+   searchParseURL('SiteSearch1');
+   searchAutoComplete('SiteSearch1', 0, '_parent');
+   $("#SiteSearch1-dialog").dialog(
+   {
+      modal: true,
+      width: 400,
+      height: 300,
+      position: { my: 'center', at: 'center', of: window },
+      resizable: true,
+      draggable: false,
+      closeOnEscape: true,
+      show: false,
+      hide: false,
+      autoOpen: false,
+      buttons: 
+      {
+         Close: function() 
+         {
+            $(this).dialog('close');
+         }
+      }
+   });
+});
+</script>
+</head>
+<body>
+<div id="space"><br></div>
+<div id="container">
+<div id="wb_Image1" style="position:absolute;left:12px;top:6px;width:977px;height:724px;z-index:0;">
+<img src="Українська мова_9.jpeg" id="Image1" alt="" width="977" height="819"></div>
+<a id="Button2" href="./index1.html" style="position:absolute;left:658px;top:567px;width:214px;height:77px;z-index:1;">ПОЧНІМО!</a>
+<form name="SiteSearch1_form" id="SiteSearch1_form" role="search" accept-charset="UTF-8" onsubmit="return searchPage(features)"></form>
+<input type="text" id="SiteSearch1" style="position:absolute;left:634px;top:24px;width:136px;height:18px;z-index:2;" name="SiteSearch1" value="" spellcheck="false" role="searchbox" form="SiteSearch1_form">
+<div id="SiteSearch1-dialog" title="Search results"></div>
+<input type="button" id="Button3" onclick="searchPage();return false;" name="Search" value="Пошук" style="position:absolute;left:787px;top:26px;width:96px;height:25px;z-index:3;">
+</div>
+</body>
+</html>
